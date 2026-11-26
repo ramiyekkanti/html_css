@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Forms</title>
+        <link rel="icon" href="images/form.png">
+    </head>
+    <body>
+        <h2><u>User Details Form</u></h2>
+        <form>
+            <lable for="username">Username:</lable>
+            <input type="text" id="username" placeholder="ShinChan">
+            <br>
+
+            <lable for="password">Password:</lable>
+            <input type="password" id="password">
+            <br>
+
+            <lable for="email">Email:</lable>
+            <input type="email" id="email">
+            <br>
+
+            <lable for="phone">Phone:</lable>
+            <input type="tel" id="phone" pattern="[0-9]{10}">
+            <br>
+
+            <lable for="bday">DOB:</lable>
+            <input type="date" id="bday">
+            <br>
+
+            <lable for="quantity">Quantity:</lable>
+            <input type="number" id="quantity" min="0" max="100">
+            <br>
+
+            <lable for="gender">Gender:</lable>
+            <lable for="Male">Male</lable>
+            <input type="radio" id="gender" value="Male" name="gendergroup">
+            <lable for="Female">Female</lable>
+            <input type="radio" id="gender" value="Female" name="gendergroup">
+            <lable for="Other">Other</lable>
+            <input type="radio" id="gender" value="Other" name="gendergroup">
+            <br>
+
+            <lable for="payment">Payment:</lable>
+            <select>
+                <option value="Visa">Visa</option>
+                <option value="MasterCard">MasterCard</option>
+                <option value="Rupay">Rupay</option>
+            </select>
+            <br>
+
+            <lable for="subscribe">Get Weekly News Letter:</lable>
+            <input type="checkbox" id="subscribe">
+            <br>
+
+            <lable for="comments">Comment:</lable>
+            <textarea rows="2" cols="20"></textarea>
+            <br>
+
+
+            <lable for="file">Upload File:</lable>
+            <input type="file" id="file" accept="image/png, image/jpeg">
+            <br>
+
+            <input type="reset"> <br>
+            <input type="submit">
+            
+        </form>
+
+    </body>
+</html>
